@@ -59,8 +59,8 @@ The strat of chain head(start from 0)
 
 ## getBlockDetail
 ### describe
-Call the method to get block detail.
-### paramter
+Call the interface to get block detail.
+### parameter
 - blockID
 
 ### response
@@ -68,4 +68,13 @@ Call the method to get block detail.
 0: success\
 1: failed
 - content: Block detail's Json format string.Included each entry in the block.
+
+## sendNewEntry
+### describe
+Call the interface to broadcast new transactions.
+### parameter
+- entry
+Included the new entries 
+
+
 
