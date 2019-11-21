@@ -57,4 +57,15 @@ The strat of chain head(start from 0)
 1: failed
 - content:Chain Head's Json format string.
 
+## getBlockDetail
+### describe
+Call the method to get block detail.
+### paramter
+- blockID
+
+### response
+- status\
+0: success\
+1: failed
+- content: Block detail's Json format string.Included each entry in the block.
 
